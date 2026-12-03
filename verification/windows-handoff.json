@@ -1,0 +1,158 @@
+{
+  "base_zip_sha256": "a2912b4fec8453ebdc30e0fc1c8069e5a92c54623b005e1cb4f3721373b894c7",
+  "execution_exit_receipts_as_deposited": {
+    "gtr-udp": {
+      "ended": "2026-12-03T00:51:44+0900",
+      "returncode": 0
+    },
+    "november": {
+      "ended": "2026-12-03T02:26:36+0900",
+      "returncode": 0
+    },
+    "paper": {
+      "ended": "2026-12-03T00:03:36+0900",
+      "returncode": 0
+    }
+  },
+  "november_local_wrapper_sha256": "4aba3f9419b16121be7738e8da1906d09d68f99ca2d12bb1f4ecaf3035e0e15f",
+  "november_original_wrapper_in_archive_is_unchanged": true,
+  "november_run_local_uid_guard_exception": true,
+  "scope": "local independent audit of deposited observations and source; no hardware rerun",
+  "tc275": {
+    "as_run_manifest_files": 583,
+    "as_run_manifest_sha256": "cfd7eaab036c0b5a709ee47e6a2874b75cb1d2d4f0abea424153fadeabdf80ac",
+    "included_as_run_files_verified": 80,
+    "sdk_files_not_distributed_fingerprints_reconciled": 503
+  },
+  "tc275_transfer_files_checked": 195,
+  "windows_source_hashes_matched_to_reviewed_runners": {
+    "network/README.md": "cc7f75677215586f24113b30fbf0472b1bd4ba959aa28cf22f68af2aa30ecb3e",
+    "network/build-openssl.sh": "bbc4079e8e633465b97f630efa59c46e1ffeaba1671b47093e2a45df94f74b6e",
+    "network/gtr_peer.py": "f5f8ce662b3d64c4f58482a95dc0d63ecf2522dee8db049de6a68f57954733cd",
+    "network/profiles.json": "6cdbb59f69de9df4c53142c625c3882e989e3db8d3eb0b81056f7765360dd187",
+    "network/run.py": "5d5e2db3db8b1f465fb1291bfa6d6c8cf9a41fd50bb4ecce71eda006e50519c0",
+    "network/source/02_network_emulation/scripts/gtr_blackout_endpoint.py": "7e770daea80e51353d00fc0dc12b7bb834a73f7000ca9fa28f46bc8a3d0983e6",
+    "network/source/02_network_emulation/scripts/gtr_net_endpoint.py": "214eb8ff25fbfd24956a37d170ee1a4f7f7a997d78dbcdb3383d9a0dbd7ddcd0",
+    "network/source/02_network_emulation/scripts/gtr_udp_endpoint.py": "b8f45173cc46915e9ea87f30b39390fe56a071e0b74d7e93bb2a6d1c2fd39f1a",
+    "network/source/02_network_emulation/scripts/reauth_demo.py": "2dae95f42bd7e60e938ebd9db9c22454de86c0edcae156cea564404fccb8ab90",
+    "network/source/02_network_emulation/scripts/run_netns_experiment.py": "760c947d4ecce298e90264570bf1584b7c78ba7b229c69307236cf2a9cb65a1d",
+    "network/source/gtr_revision_protocol.py": "ea3865d36d92b22eaf7317bdb5914602454b26c88b7cbd5524bbc1cb98ac5216",
+    "network/test_runner.py": "39a2d75deaba53d44a839119db87ea3ac48523197173b319718c928032e10cc0",
+    "network/tls_peer.c": "afc04c6607c9d92e70ebfc7a11293a7bab3cf41117497fc4d1e2656392e41456",
+    "november-wsl/02_network_emulation/scripts/full_reattest_node.py": "c47a51b927c69a41f991820c71e276219492f0ac3b75c8a81e2e347d958ea192",
+    "november-wsl/02_network_emulation/scripts/gtr_blackout_endpoint.py": "7e770daea80e51353d00fc0dc12b7bb834a73f7000ca9fa28f46bc8a3d0983e6",
+    "november-wsl/02_network_emulation/scripts/gtr_net_endpoint.py": "214eb8ff25fbfd24956a37d170ee1a4f7f7a997d78dbcdb3383d9a0dbd7ddcd0",
+    "november-wsl/02_network_emulation/scripts/gtr_udp_endpoint.py": "348d3c6e77e1925470d83acbfa2b69ab3d50df3b664809805affe8ee299b5086",
+    "november-wsl/02_network_emulation/scripts/reauth_demo.py": "2dae95f42bd7e60e938ebd9db9c22454de86c0edcae156cea564404fccb8ab90",
+    "november-wsl/02_network_emulation/scripts/run_ack_expiry_experiment.py": "8007986e92fcbd90f72c04c0e5b01cb9f3a8830fc7ade681a1b3780e1bb102ec",
+    "november-wsl/02_network_emulation/scripts/run_blackout_experiment.py": "c322e371e8b7bf572c14b1ef6d6d219871621bcec1e244af853b141e8ac655b6",
+    "november-wsl/02_network_emulation/scripts/run_full_reattest_experiment.py": "56eb6e0f8a2c1702938b0ccf3cdeb92258e228603691499b5cfd85c590aa6d18",
+    "november-wsl/02_network_emulation/scripts/run_m4_loss_recovery_experiment.py": "c964a91c65a0bb1245f7faf3bbd886e74219acb7488bde56a7a1890bf1e8502a",
+    "november-wsl/02_network_emulation/scripts/run_netns_experiment.py": "f1144dc2864aea4411b54aa4b454654d1542b981797035611d67e527ad9320e9",
+    "november-wsl/02_network_emulation/scripts/run_pq_tls_peer_baseline.py": "3b377061942bde9bce1b9653d0ea5e94c8068b1610085b34a338829e052a3678",
+    "november-wsl/02_network_emulation/scripts/run_udp_experiment.py": "20ff36ab63478e65b6b447e9fb32f94fbd4a52a7b2798104c69ff9ad97d6f2e2",
+    "november-wsl/README.md": "a1d1fe1446f6cced85a8d43fd4a2a8779ad97b36745618e5df51d8b7adb1ef24",
+    "november-wsl/gtr_revision_protocol.py": "ea3865d36d92b22eaf7317bdb5914602454b26c88b7cbd5524bbc1cb98ac5216",
+    "november-wsl/run_campaign.sh": "ae64ee97a06491cb8de3c16f684c25c5da58aa5ddc58f062342f445652dd187c"
+  },
+  "wsl2": {
+    "december": {
+      "gtr-udp": {
+        "harness_termination_failures_among_gtr_adoption_successes": 1,
+        "main_conditions": 12,
+        "preflight": 11,
+        "runner_summary_groups": 23,
+        "scheduled": 1200,
+        "stage_counts": {
+          "main": {
+            "ok": 1011,
+            "other": 189
+          },
+          "preflight": {
+            "ok": 11
+          }
+        }
+      },
+      "netem-quick": {
+        "harness_termination_failures_among_gtr_adoption_successes": 0,
+        "main_conditions": 13,
+        "preflight": 11,
+        "runner_summary_groups": 24,
+        "scheduled": 13,
+        "stage_counts": {
+          "main": {
+            "ok": 13
+          },
+          "preflight": {
+            "ok": 11
+          }
+        }
+      },
+      "paper": {
+        "harness_termination_failures_among_gtr_adoption_successes": 0,
+        "main_conditions": 28,
+        "preflight": 11,
+        "runner_summary_groups": 63,
+        "scheduled": 3040,
+        "stage_counts": {
+          "calibration": {
+            "ok": 222,
+            "timeout": 18
+          },
+          "main": {
+            "ok": 2604,
+            "timeout": 196
+          },
+          "preflight": {
+            "ok": 11
+          }
+        }
+      },
+      "smoke": {
+        "harness_termination_failures_among_gtr_adoption_successes": 0,
+        "main_conditions": 11,
+        "preflight": 0,
+        "runner_summary_groups": 11,
+        "scheduled": 33,
+        "stage_counts": {
+          "main": {
+            "ok": 33
+          }
+        }
+      }
+    },
+    "november": {
+      "ack-blackout": {
+        "attempted": 100,
+        "conditions": 1,
+        "successes": 100
+      },
+      "ack-expiry": {
+        "attempted": 1000,
+        "conditions": 1,
+        "successes": 1000
+      },
+      "fresh-pq-tls": {
+        "attempted": 600,
+        "conditions": 6,
+        "successes": 600
+      },
+      "gtr-rtt": {
+        "attempted": 600,
+        "conditions": 6,
+        "successes": 600
+      },
+      "m4-loss": {
+        "attempted": 100,
+        "conditions": 1,
+        "successes": 100
+      },
+      "udp": {
+        "attempted": 1200,
+        "conditions": 12,
+        "successes": 1007
+      }
+    }
+  },
+  "wsl2_transfer_files_checked": 130
+}

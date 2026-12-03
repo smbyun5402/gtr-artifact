@@ -1,0 +1,584 @@
+[
+  {
+    "cell": "dtls-dhe-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 1.652707,
+      "p95_nearest_rank": 1.652707
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7265,
+      "p95_nearest_rank": 7265
+    },
+    "server_bytes": {
+      "median": 1331,
+      "p95_nearest_rank": 1331
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0-timer150",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 1.617926,
+      "p95_nearest_rank": 1.617926
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7265,
+      "p95_nearest_rank": 7265
+    },
+    "server_bytes": {
+      "median": 1331,
+      "p95_nearest_rank": 1331
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 201.509875,
+      "p95_nearest_rank": 201.509875
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7265,
+      "p95_nearest_rank": 7265
+    },
+    "server_bytes": {
+      "median": 1331,
+      "p95_nearest_rank": 1331
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l0-timer150",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 201.293495,
+      "p95_nearest_rank": 201.293495
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7265,
+      "p95_nearest_rank": 7265
+    },
+    "server_bytes": {
+      "median": 1331,
+      "p95_nearest_rank": 1331
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l20",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 3180.050888,
+      "p95_nearest_rank": 3180.050888
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 21631,
+      "p95_nearest_rank": 21631
+    },
+    "server_bytes": {
+      "median": 1331,
+      "p95_nearest_rank": 1331
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l20-timer150",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 776.825988,
+      "p95_nearest_rank": 776.825988
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 14612,
+      "p95_nearest_rank": 14612
+    },
+    "server_bytes": {
+      "median": 3913,
+      "p95_nearest_rank": 3913
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-full-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 3.066201,
+      "p95_nearest_rank": 3.066201
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 16093,
+      "p95_nearest_rank": 16093
+    },
+    "server_bytes": {
+      "median": 16265,
+      "p95_nearest_rank": 16265
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-full-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 202.292407,
+      "p95_nearest_rank": 202.292407
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 16093,
+      "p95_nearest_rank": 16093
+    },
+    "server_bytes": {
+      "median": 16265,
+      "p95_nearest_rank": 16265
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 1.501686,
+      "p95_nearest_rank": 1.501686
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7266,
+      "p95_nearest_rank": 7266
+    },
+    "server_bytes": {
+      "median": 235,
+      "p95_nearest_rank": 235
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0-timer150",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 1.611193,
+      "p95_nearest_rank": 1.611193
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7266,
+      "p95_nearest_rank": 7266
+    },
+    "server_bytes": {
+      "median": 235,
+      "p95_nearest_rank": 235
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-ke-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 201.273351,
+      "p95_nearest_rank": 201.273351
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7266,
+      "p95_nearest_rank": 7266
+    },
+    "server_bytes": {
+      "median": 235,
+      "p95_nearest_rank": 235
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "dtls-ke-rtt100-l0-timer150",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 201.096842,
+      "p95_nearest_rank": 201.096842
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 7266,
+      "p95_nearest_rank": 7266
+    },
+    "server_bytes": {
+      "median": 235,
+      "p95_nearest_rank": 235
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "gtr-selective-R1-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 35.600158,
+      "p95_nearest_rank": 35.600158
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 9083,
+      "p95_nearest_rank": 9083
+    },
+    "server_bytes": {
+      "median": 8039,
+      "p95_nearest_rank": 8039
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "gtr-selective-R1-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 335.494839,
+      "p95_nearest_rank": 335.494839
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 9083,
+      "p95_nearest_rank": 9083
+    },
+    "server_bytes": {
+      "median": 8039,
+      "p95_nearest_rank": 8039
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 52.280891,
+      "p95_nearest_rank": 52.280891
+    },
+    "post_connect_ms": {
+      "median": 51.609548,
+      "p95_nearest_rank": 51.609548
+    },
+    "client_bytes": {
+      "median": 5406,
+      "p95_nearest_rank": 5406
+    },
+    "server_bytes": {
+      "median": 4623,
+      "p95_nearest_rank": 4623
+    },
+    "state_write_ms": {
+      "median": 2.802594,
+      "p95_nearest_rank": 2.802594
+    }
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 457.665318,
+      "p95_nearest_rank": 457.665318
+    },
+    "post_connect_ms": {
+      "median": 356.873179,
+      "p95_nearest_rank": 356.873179
+    },
+    "client_bytes": {
+      "median": 5406,
+      "p95_nearest_rank": 5406
+    },
+    "server_bytes": {
+      "median": 4623,
+      "p95_nearest_rank": 4623
+    },
+    "state_write_ms": {
+      "median": 30.756198,
+      "p95_nearest_rank": 30.756198
+    }
+  },
+  {
+    "cell": "gtr-udp-R1-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 34.016527,
+      "p95_nearest_rank": 34.016527
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 5562,
+      "p95_nearest_rank": 5562
+    },
+    "server_bytes": {
+      "median": 4779,
+      "p95_nearest_rank": 4779
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "gtr-udp-R1-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 341.634725,
+      "p95_nearest_rank": 341.634725
+    },
+    "post_connect_ms": null,
+    "client_bytes": {
+      "median": 5562,
+      "p95_nearest_rank": 5562
+    },
+    "server_bytes": {
+      "median": 4779,
+      "p95_nearest_rank": 4779
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-dhe-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 2.465001,
+      "p95_nearest_rank": 2.465001
+    },
+    "post_connect_ms": {
+      "median": 2.368509,
+      "p95_nearest_rank": 2.368509
+    },
+    "client_bytes": {
+      "median": 7178,
+      "p95_nearest_rank": 7178
+    },
+    "server_bytes": {
+      "median": 1297,
+      "p95_nearest_rank": 1297
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-dhe-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 251.424906,
+      "p95_nearest_rank": 251.424906
+    },
+    "post_connect_ms": {
+      "median": 151.196201,
+      "p95_nearest_rank": 151.196201
+    },
+    "client_bytes": {
+      "median": 7178,
+      "p95_nearest_rank": 7178
+    },
+    "server_bytes": {
+      "median": 1297,
+      "p95_nearest_rank": 1297
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-full-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 1.918436,
+      "p95_nearest_rank": 1.918436
+    },
+    "post_connect_ms": {
+      "median": 1.755727,
+      "p95_nearest_rank": 1.755727
+    },
+    "client_bytes": {
+      "median": 15750,
+      "p95_nearest_rank": 15750
+    },
+    "server_bytes": {
+      "median": 15675,
+      "p95_nearest_rank": 15675
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-full-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 452.332876,
+      "p95_nearest_rank": 452.332876
+    },
+    "post_connect_ms": {
+      "median": 352.081713,
+      "p95_nearest_rank": 352.081713
+    },
+    "client_bytes": {
+      "median": 15750,
+      "p95_nearest_rank": 15750
+    },
+    "server_bytes": {
+      "median": 15675,
+      "p95_nearest_rank": 15675
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-ke-rtt0-l0",
+    "stage": "preflight",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 2.357723,
+      "p95_nearest_rank": 2.357723
+    },
+    "post_connect_ms": {
+      "median": 2.223479,
+      "p95_nearest_rank": 2.223479
+    },
+    "client_bytes": {
+      "median": 7179,
+      "p95_nearest_rank": 7179
+    },
+    "server_bytes": {
+      "median": 201,
+      "p95_nearest_rank": 201
+    },
+    "state_write_ms": null
+  },
+  {
+    "cell": "tls-ke-rtt100-l0",
+    "stage": "main",
+    "attempts": 1,
+    "successes": 1,
+    "counts": {
+      "ok": 1
+    },
+    "elapsed_ms": {
+      "median": 251.043028,
+      "p95_nearest_rank": 251.043028
+    },
+    "post_connect_ms": {
+      "median": 150.860265,
+      "p95_nearest_rank": 150.860265
+    },
+    "client_bytes": {
+      "median": 7179,
+      "p95_nearest_rank": 7179
+    },
+    "server_bytes": {
+      "median": 201,
+      "p95_nearest_rank": 201
+    },
+    "state_write_ms": null
+  }
+]

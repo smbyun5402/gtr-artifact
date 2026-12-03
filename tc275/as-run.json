@@ -1,0 +1,22 @@
+{
+  "status": "recorded-data replay; exact edited benchmark firmware project not in this archive",
+  "board": "Hitex ShieldBuddy KIT_AURIX_TC275_ARD_SB",
+  "ads_version": "1.10.40",
+  "toolchain": "TASKING VX-toolset for ADS non-commercial v1.1r8 Build 22011964",
+  "optimization": "-O2 --tradeoff=4",
+  "aurix_examples": "https://github.com/Infineon/AURIX_code_examples/tree/fa75e2f024d337cec8a23cb51e7e1eb90a43b2b3",
+  "aurix_example_names": ["STM_Interrupt_1_KIT_TC275_SB", "ASCLIN_Shell_UART_1_KIT_TC275_SB"],
+  "mlkem_native": "https://github.com/pq-code-package/mlkem-native/tree/4d69d6b0358e678e3a694ea1bb8404a41770f68e",
+  "cpu_hz": 200000000,
+  "stm_hz": 100000000,
+  "cpu0_user_stack_reserved_bytes": 32768,
+  "warm_up_per_operation": 100,
+  "batches": 3,
+  "attempts_per_batch_per_operation": 1000,
+  "kat_ids": {"keygen": 26, "encaps": 26, "decaps": 86},
+  "expected_firmware_source_sha256": {
+    "Cpu0_Main.c": "8f29b9d85c9e9e213d1c932dd7145e3c4562edd0f1c574c275c8693cad8e86ae",
+    "gtr_kat_vectors.h": "a16069562e204b76f78fb212b3abdcc84b607946b7c43c026b9f3b9398df8689",
+    "Lcf_Tasking_Tricore_Tc.lsl": "8c17660e71d9cf053938f359837fae32933b25966f894f8a60bc7a6e9ba8c5d4"
+  }
+}

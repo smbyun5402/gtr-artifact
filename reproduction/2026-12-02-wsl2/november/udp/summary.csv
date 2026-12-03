@@ -1,0 +1,13 @@
+actual_blackout_ms_median,actual_blackout_ms_n,actual_blackout_ms_p95,attempts,condition,counts,failures,fresh_reconnect_ttsc_ms_median,fresh_reconnect_ttsc_ms_n,fresh_reconnect_ttsc_ms_p95,handshake_total_ms_median,handshake_total_ms_n,handshake_total_ms_p95,initiator_key_confirmation_ms_median,initiator_key_confirmation_ms_n,initiator_key_confirmation_ms_p95,p95_method,recovery_after_restore_ms_median,recovery_after_restore_ms_n,recovery_after_restore_ms_p95,retry_exhausted_ms_median,retry_exhausted_ms_n,retry_exhausted_ms_p95,successes,ttsc_ms_median,ttsc_ms_n,ttsc_ms_p95
+,0,,100,udp-raw-loss0-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,324.930764,100,326.4437726
+,0,,100,udp-raw-loss10-rtt100,"{""ok"":98,""retry_exhausted"":2}",2,,0,,,0,,,0,,interpolated,,0,,,0,,98,476.7604535,98,1995.7642937999988
+,0,,100,udp-raw-loss20-rtt100,"{""ok"":73,""retry_exhausted"":27}",27,,0,,,0,,,0,,interpolated,,0,,,0,,73,1077.705849,73,2836.7078857999973
+,0,,100,udp-raw-loss30-rtt100,"{""retry_exhausted"":63,""ok"":36,""timeout"":1}",64,,0,,,0,,,0,,interpolated,,0,,,0,,36,1369.4401444999999,36,3540.667926
+,0,,100,udp-raw-loss40-rtt100,"{""retry_exhausted"":88,""ok"":11,""timeout"":1}",89,,0,,,0,,,0,,interpolated,,0,,,0,,11,2878.856215,11,4523.4505345
+,0,,100,udp-raw-loss5-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,325.983034,100,776.51054055
+,0,,100,udp-selective-fragment-loss0-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,325.301925,100,326.35959815
+,0,,100,udp-selective-fragment-loss10-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,479.431315,100,1078.2251476
+,0,,100,udp-selective-fragment-loss20-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,927.89666,100,1828.9518119
+,0,,100,udp-selective-fragment-loss30-rtt100,"{""ok"":98,""retry_exhausted"":1,""timeout"":1}",2,,0,,,0,,,0,,interpolated,,0,,,0,,98,1230.0849745,98,3204.1942457499986
+,0,,100,udp-selective-fragment-loss40-rtt100,"{""timeout"":2,""ok"":91,""retry_exhausted"":7}",9,,0,,,0,,,0,,interpolated,,0,,,0,,91,1981.258283,91,4233.794459
+,0,,100,udp-selective-fragment-loss5-rtt100,"{""ok"":100}",0,,0,,,0,,,0,,interpolated,,0,,,0,,100,330.7197875,100,628.23256645

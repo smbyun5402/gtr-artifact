@@ -1,0 +1,11 @@
+{
+  "adoption_policy": "responder commits after authenticated CONF_I; initiator commits after authenticated ACK_R; M4 verification alone never adopts",
+  "generated_utc": "2026-12-02T15:54:33.988497+00:00",
+  "network": "Linux namespaces; 10.0 ms RTT; 100% loss begins immediately before M4 for 0.75 s",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "purpose": "force loss of every M4 delivery through retry exhaustion, verify that neither endpoint promotes the candidate, restore the link, and run a fresh GT-R execution from the prior state",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "retry_policy": "initial delivery plus three retries with 0.02, 0.04, 0.08, and 0.16 s timeouts",
+  "schema": "gtr.m4-loss-recovery.manifest.v1"
+}

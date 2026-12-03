@@ -1,0 +1,33 @@
+[
+  {
+    "condition": "ack-expiry",
+    "attempts": 1000,
+    "successes": 1000,
+    "failures": 0,
+    "counts": {
+      "ok": 1000
+    },
+    "p95_method": "interpolated",
+    "ttsc_ms_n": 0,
+    "ttsc_ms_median": null,
+    "ttsc_ms_p95": null,
+    "initiator_key_confirmation_ms_n": 0,
+    "initiator_key_confirmation_ms_median": null,
+    "initiator_key_confirmation_ms_p95": null,
+    "recovery_after_restore_ms_n": 0,
+    "recovery_after_restore_ms_median": null,
+    "recovery_after_restore_ms_p95": null,
+    "handshake_total_ms_n": 0,
+    "handshake_total_ms_median": null,
+    "handshake_total_ms_p95": null,
+    "actual_blackout_ms_n": 0,
+    "actual_blackout_ms_median": null,
+    "actual_blackout_ms_p95": null,
+    "fresh_reconnect_ttsc_ms_n": 0,
+    "fresh_reconnect_ttsc_ms_median": null,
+    "fresh_reconnect_ttsc_ms_p95": null,
+    "retry_exhausted_ms_n": 1000,
+    "retry_exhausted_ms_median": 3750.0,
+    "retry_exhausted_ms_p95": 3750.0
+  }
+]

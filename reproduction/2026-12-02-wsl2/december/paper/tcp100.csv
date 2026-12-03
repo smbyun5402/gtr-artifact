@@ -1,0 +1,5 @@
+attempts,client_bytes_median,client_bytes_n,client_bytes_p95,condition,counts,elapsed_ms_median,elapsed_ms_n,elapsed_ms_p95,failures,p95_method,post_connect_ms_median,post_connect_ms_n,post_connect_ms_p95,server_bytes_median,server_bytes_n,server_bytes_p95,state_write_ms_median,state_write_ms_n,state_write_ms_p95,successes
+100,5406.0,100,5406,gtr-tcp-R1-rtt100-l0,"{""ok"":100}",449.30917450000004,100,452.46994,0,nearest-rank,348.58005049999997,100,351.785262,4623.0,100,4623,3.1085205,100,3.749266,100
+100,7178.0,100,7178,tls-dhe-rtt100-l0,"{""ok"":100}",251.0008415,100,251.20516,0,nearest-rank,150.857065,100,151.030465,1297.0,100,1297,,0,,100
+100,15750.0,100,15750,tls-full-rtt100-l0,"{""ok"":100}",451.6998865,100,452.038317,0,nearest-rank,351.520019,100,351.840665,15675.0,100,15675,,0,,100
+100,7179.0,100,7179,tls-ke-rtt100-l0,"{""ok"":100}",250.925872,100,251.131203,0,nearest-rank,150.7739865,100,150.94937,201.0,100,201,,0,,100

@@ -1,0 +1,134 @@
+{
+  "cryptography": "OpenSSL 4.0.2 ML-KEM-768 plus HKDF-SHA-256/HMAC-SHA-256",
+  "fragment_payload_bytes": 900,
+  "generated_utc": "2026-12-02T16:47:43.310178+00:00",
+  "initial_plus_retries": 6,
+  "network": "Linux namespaces; 100.0 ms configured RTT; independent netem loss on router egress",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "schema": "gtr.udp.manifest.v1",
+  "transport": "paired comparison of raw whole-message UDP retransmission and application-layer fragmentation with per-fragment acknowledgements; on timeout the selective mode retransmits only unacknowledged fragments",
+  "conditions": [
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss0-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss5-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 5.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss10-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 10.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss20-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 20.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss30-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 30.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-raw-loss40-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 40.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "raw"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss0-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss5-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 5.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss10-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 10.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss20-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 20.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss30-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 30.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    },
+    {
+      "fragment_bytes": 900,
+      "id": "udp-selective-fragment-loss40-rtt100",
+      "jitter_ms": 0.0,
+      "loss_percent": 40.0,
+      "max_retries": 5,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "transport_mode": "selective-fragment"
+    }
+  ]
+}

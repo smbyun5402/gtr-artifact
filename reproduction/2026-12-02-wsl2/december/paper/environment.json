@@ -1,0 +1,11 @@
+{
+  "openssl_cli": "OpenSSL 4.1.0 23 Oct 2026 (Library: OpenSSL 4.1.0 23 Oct 2026)",
+  "leaf_der_bytes": {
+    "server": 5496,
+    "client": 5496
+  },
+  "peer_source_sha256": "afc04c6607c9d92e70ebfc7a11293a7bab3cf41117497fc4d1e2656392e41456",
+  "os": "Linux",
+  "machine": "x86_64",
+  "python": "3.12.3"
+}

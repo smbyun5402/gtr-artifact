@@ -1,0 +1,84 @@
+{
+  "all_original_attempts_in_denominators": true,
+  "batches": {
+    "december-gtr-udp": {
+      "counts": {
+        "ok": 1011,
+        "other": 189
+      },
+      "harness_termination_failures_among_gtr_adoption_successes": 1,
+      "main": 1200,
+      "preflight": 11,
+      "scheduled": 1200
+    },
+    "december-netem-quick": {
+      "counts": {
+        "ok": 13
+      },
+      "harness_termination_failures_among_gtr_adoption_successes": 0,
+      "main": 13,
+      "preflight": 11,
+      "scheduled": 13
+    },
+    "december-paper": {
+      "counts": {
+        "ok": 2826,
+        "timeout": 214
+      },
+      "harness_termination_failures_among_gtr_adoption_successes": 0,
+      "main": 2800,
+      "preflight": 11,
+      "scheduled": 3040
+    },
+    "december-smoke": {
+      "counts": {
+        "ok": 33
+      },
+      "harness_termination_failures_among_gtr_adoption_successes": 0,
+      "main": 33,
+      "preflight": 0,
+      "scheduled": 33
+    },
+    "november-ack-blackout": {
+      "attempted": 100,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "successes": 100
+    },
+    "november-ack-expiry": {
+      "attempted": 1000,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "successes": 1000
+    },
+    "november-fresh-pq-tls": {
+      "attempted": 600,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "successes": 600
+    },
+    "november-gtr-rtt": {
+      "attempted": 600,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "successes": 600
+    },
+    "november-m4-loss": {
+      "attempted": 100,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "fully_verified_objective_passes": 100,
+      "intended_failed_protocol_phases": 100,
+      "recovery_protocol_successes": 100,
+      "source_objective_passes": 100,
+      "successes": 100
+    },
+    "november-udp": {
+      "attempted": 1200,
+      "failure_details": "opaque error/packet strings withheld; only categorized observations exported",
+      "successes": 1007
+    }
+  },
+  "december_p95": "nearest-rank",
+  "keys_certificates_tickets_keylogs_pcaps_enrollment_and_state_excluded": true,
+  "november_controller_uid_exception_approved": true,
+  "november_p95": "interpolated",
+  "per_attempt_fingerprints_removed_in_public_copy": true,
+  "pinned_source_unchanged": true,
+  "status": "complete"
+}

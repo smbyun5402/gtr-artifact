@@ -1,0 +1,127 @@
+theory GTR_Adoption
+begin
+
+/*
+  Abstract multiset-rewrite model of GT-R's protected adoption phase.
+
+  Authenticated CONF_I and ACK_R values are represented by typed message
+  facts; their cryptographic unforgeability is discharged by the separate
+  static-KEM/core model and the computational authentication argument.  This
+  model focuses on the stateful part: compare-and-commit, duplicate ACK replay,
+  permanent ACK loss, candidate expiry, R2 escalation, and version-matched
+  rollback recovery.
+*/
+
+rule Initialize:
+  [ Fr(~sid), Fr(~k), Fr(~e0), Fr(~e1), Fr(~v0), Fr(~v1) ]
+  --[ Initialized(~sid, ~k, ~e0, ~e1, ~v0, ~v1) ]->
+  [ ActiveI(~sid, ~e0, ~v0)
+  , ActiveR(~sid, ~e0, ~v0)
+  , CandidateI(~sid, ~k, ~e0, ~e1, ~v0, ~v1)
+  , CandidateR(~sid, ~k, ~e0, ~e1, ~v0, ~v1)
+  , ConfPermit(~sid)
+  , RestorePermitI(~sid)
+  , RestorePermitR(~sid)
+  , !SealedI(~sid, ~e0, ~v0)
+  , !SealedR(~sid, ~e0, ~v0) ]
+
+rule SendConfI:
+  [ CandidateI(sid, k, e0, e1, v0, v1), ConfPermit(sid) ]
+  --[ ConfISent(sid, k, e1) ]->
+  [ CandidateI(sid, k, e0, e1, v0, v1), ConfMessage(sid, k, e1) ]
+
+rule CommitResponder:
+  [ ConfMessage(sid, k, e1)
+  , CandidateR(sid, k, e0, e1, v0, v1)
+  , ActiveR(sid, e0, v0) ]
+  --[ CommitR(sid, k, e1, v1), AckRSent(sid, k, e1) ]->
+  [ ActiveR(sid, e1, v1)
+  , CompletionR(sid, k, e1, v1)
+  , AckMessage(sid, k, e1)
+  , ReplayPermit(sid)
+  , !SealedR(sid, e1, v1) ]
+
+rule DropAckR:
+  [ AckMessage(sid, k, e1) ]
+  --[ AckRDropped(sid, k, e1) ]->
+  [ ]
+
+rule ReplayAckR:
+  [ CompletionR(sid, k, e1, v1), ReplayPermit(sid) ]
+  --[ AckRReplayed(sid, k, e1) ]->
+  [ CompletionR(sid, k, e1, v1), AckMessage(sid, k, e1) ]
+
+rule CommitInitiator:
+  [ AckMessage(sid, k, e1)
+  , CandidateI(sid, k, e0, e1, v0, v1)
+  , ActiveI(sid, e0, v0) ]
+  --[ CommitI(sid, k, e1, v1) ]->
+  [ ActiveI(sid, e1, v1), !SealedI(sid, e1, v1) ]
+
+rule ExpireInitiatorCandidate:
+  [ CandidateI(sid, k, e0, e1, v0, v1)
+  , ActiveI(sid, e0, v0) ]
+  --[ CandidateExpired(sid, k, e1), R2Required(sid) ]->
+  [ ActiveI(sid, e0, v0) ]
+
+rule ExpireResponderCompletion:
+  [ CompletionR(sid, k, e1, v1) ]
+  --[ CompletionExpired(sid, k, e1) ]->
+  [ ]
+
+rule RestoreInitiatorSameVersion:
+  [ RestorePermitI(sid), ActiveI(sid, e, v), !SealedI(sid, e, v) ]
+  --[ RestoreIAccepted(sid, e, v) ]->
+  [ ActiveI(sid, e, v) ]
+
+rule RestoreResponderSameVersion:
+  [ RestorePermitR(sid), ActiveR(sid, e, v), !SealedR(sid, e, v) ]
+  --[ RestoreRAccepted(sid, e, v) ]->
+  [ ActiveR(sid, e, v) ]
+
+lemma executable_mutual_adoption:
+  exists-trace
+    "Ex sid k e v #i #j. CommitR(sid,k,e,v)@i & CommitI(sid,k,e,v)@j"
+
+lemma initiator_commit_has_responder_commit:
+  "All sid k e v #i. CommitI(sid,k,e,v)@i ==>
+     (Ex #j. CommitR(sid,k,e,v)@j & j < i)"
+
+lemma responder_commits_once:
+  "All sid k1 k2 e1 e2 v1 v2 #i #j.
+     CommitR(sid,k1,e1,v1)@i & CommitR(sid,k2,e2,v2)@j ==> #i = #j"
+
+lemma expired_candidate_never_commits:
+  "All sid k e #i. CandidateExpired(sid,k,e)@i ==>
+     not (Ex v #j. CommitI(sid,k,e,v)@j & i < j)"
+
+lemma candidate_expiry_requires_r2:
+  "All sid k e #i. CandidateExpired(sid,k,e)@i ==>
+     R2Required(sid)@i"
+
+lemma rollback_keeps_committed_initiator_version:
+  "All sid k e v #i er vr #j.
+     CommitI(sid,k,e,v)@i & RestoreIAccepted(sid,er,vr)@j & i < j
+     ==> er = e & vr = v"
+
+lemma rollback_keeps_committed_responder_version:
+  "All sid k e v #i er vr #j.
+     CommitR(sid,k,e,v)@i & RestoreRAccepted(sid,er,vr)@j & i < j
+     ==> er = e & vr = v"
+
+lemma permanent_ack_loss_reaches_r2:
+  exists-trace
+    "Ex sid k e v #r #d #x.
+       CommitR(sid,k,e,v)@r & AckRDropped(sid,k,e)@d
+       & CandidateExpired(sid,k,e)@x & r < d & d < x
+       & R2Required(sid)@x
+       & not (Ex vi #i. CommitI(sid,k,e,vi)@i)"
+
+lemma replayed_ack_recovers_same_state:
+  exists-trace
+    "Ex sid k e v #r #d #p #i.
+       CommitR(sid,k,e,v)@r & AckRDropped(sid,k,e)@d
+       & AckRReplayed(sid,k,e)@p & CommitI(sid,k,e,v)@i
+       & r < d & d < p & p < i"
+
+end

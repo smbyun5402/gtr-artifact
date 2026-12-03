@@ -1,0 +1,332 @@
+[
+  {
+    "cell": "tls-full-rtt0-l0",
+    "protocol": "tls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "tls-dhe-rtt0-l0",
+    "protocol": "tls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "tls-ke-rtt0-l0",
+    "protocol": "tls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-full-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt0-l0",
+    "protocol": "gtr-tcp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-udp-R1-rtt0-l0",
+    "protocol": "gtr-udp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-selective-R1-rtt0-l0",
+    "protocol": "gtr-selective",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "tls-full-rtt0-l0",
+    "protocol": "tls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "tls-dhe-rtt0-l0",
+    "protocol": "tls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "tls-ke-rtt0-l0",
+    "protocol": "tls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "dtls-full-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt0-l0",
+    "protocol": "gtr-tcp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "gtr-udp-R1-rtt0-l0",
+    "protocol": "gtr-udp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "gtr-selective-R1-rtt0-l0",
+    "protocol": "gtr-selective",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 1
+  },
+  {
+    "cell": "tls-full-rtt0-l0",
+    "protocol": "tls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "tls-dhe-rtt0-l0",
+    "protocol": "tls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "tls-ke-rtt0-l0",
+    "protocol": "tls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "dtls-full-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "full",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "dtls-dhe-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "dtls-ke-rtt0-l0-timer150",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt0-l0",
+    "protocol": "gtr-tcp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "gtr-udp-R1-rtt0-l0",
+    "protocol": "gtr-udp",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  },
+  {
+    "cell": "gtr-selective-R1-rtt0-l0",
+    "protocol": "gtr-selective",
+    "mode": "R1",
+    "rtt_ms": 0,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 2
+  }
+]

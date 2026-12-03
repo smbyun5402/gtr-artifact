@@ -1,0 +1,61 @@
+{
+  "cryptography": "OpenSSL ML-KEM-768 for ephemeral, static, and target-epoch FS-KEM; Python HKDF-SHA-256/HMAC-SHA-256 for the key schedule and tags",
+  "generated_utc": "2026-12-02T17:03:02.167448+00:00",
+  "network_topology": "gtr_eval_i(10.10.0.2) -- gtr_eval_r -- gtr_eval_j(10.20.0.2)",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "schema": "gtr.netns.manifest.v1",
+  "suite": "rtt",
+  "timing_scope": "TCP connect through verified ACK_R after M1--M4 and protected CONF_I; both endpoints have committed matching state; enrollment excluded",
+  "transport": "TCP; length-prefixed canonical JSON frames",
+  "conditions": [
+    {
+      "id": "rtt10-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 10.0
+    },
+    {
+      "id": "rtt50-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 50.0
+    },
+    {
+      "id": "rtt100-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 100.0
+    },
+    {
+      "id": "rtt200-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 200.0
+    },
+    {
+      "id": "rtt500-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 500.0
+    },
+    {
+      "id": "rtt1000-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 1000.0
+    }
+  ],
+  "source_sha256": {
+    "gtr_net_endpoint.py": "214eb8ff25fbfd24956a37d170ee1a4f7f7a997d78dbcdb3383d9a0dbd7ddcd0",
+    "reauth_demo.py": "2dae95f42bd7e60e938ebd9db9c22454de86c0edcae156cea564404fccb8ab90",
+    "run_netns_experiment.py": "f1144dc2864aea4411b54aa4b454654d1542b981797035611d67e527ad9320e9"
+  }
+}

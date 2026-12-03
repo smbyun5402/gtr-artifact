@@ -1,0 +1,7 @@
+attempts,client_bytes_median,client_bytes_n,client_bytes_p95,condition,counts,elapsed_ms_median,elapsed_ms_n,elapsed_ms_p95,failures,p95_method,post_connect_ms_median,post_connect_ms_n,post_connect_ms_p95,server_bytes_median,server_bytes_n,server_bytes_p95,state_write_ms_median,state_write_ms_n,state_write_ms_p95,successes
+100,7429.0,100,14530,dtls-dhe-rtt100-l10-timer150,"{""ok"":100}",341.5330725,100,632.916421,0,nearest-rank,,0,,1331.0,100,2622,,0,,100
+100,14448.0,100,28814,dtls-dhe-rtt100-l20-timer150,"{""ok"":100}",482.36433999999997,100,1366.027635,0,nearest-rank,,0,,1351.0,100,3913,,0,,100
+100,21713,95,43180,dtls-dhe-rtt100-l40-timer150,"{""ok"":95,""timeout"":5}",1365.448985,95,9877.290479,5,nearest-rank,,0,,2662,95,6495,,0,,95
+100,7348.0,100,14614,dtls-ke-rtt100-l10-timer150,"{""ok"":100}",341.3694405,100,632.706012,0,nearest-rank,,0,,235.0,100,470,,0,,100
+100,14532.0,100,21716,dtls-ke-rtt100-l20-timer150,"{""ok"":100}",482.17926350000005,100,1365.570377,0,nearest-rank,,0,,275.0,100,665,,0,,100
+100,21716.0,98,43350,dtls-ke-rtt100-l40-timer150,"{""ok"":98,""timeout"":2}",1295.7387924999998,98,9737.52388,2,nearest-rank,,0,,625.0,98,1055,,0,,98

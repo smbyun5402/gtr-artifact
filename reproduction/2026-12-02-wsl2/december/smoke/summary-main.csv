@@ -1,0 +1,12 @@
+attempts,client_bytes_median,client_bytes_n,client_bytes_p95,condition,counts,elapsed_ms_median,elapsed_ms_n,elapsed_ms_p95,failures,p95_method,post_connect_ms_median,post_connect_ms_n,post_connect_ms_p95,server_bytes_median,server_bytes_n,server_bytes_p95,state_write_ms_median,state_write_ms_n,state_write_ms_p95,successes
+3,7265,3,7265,dtls-dhe-rtt0-l0,"{""ok"":3}",1.600924,3,1.781487,0,nearest-rank,,0,,1331,3,1331,,0,,3
+3,7265,3,7265,dtls-dhe-rtt0-l0-timer150,"{""ok"":3}",1.552622,3,1.556429,0,nearest-rank,,0,,1331,3,1331,,0,,3
+3,16093,3,16093,dtls-full-rtt0-l0,"{""ok"":3}",3.433333,3,3.507517,0,nearest-rank,,0,,16265,3,16265,,0,,3
+3,7266,3,7266,dtls-ke-rtt0-l0,"{""ok"":3}",1.466809,3,1.543936,0,nearest-rank,,0,,235,3,235,,0,,3
+3,7266,3,7266,dtls-ke-rtt0-l0-timer150,"{""ok"":3}",1.471298,3,1.52499,0,nearest-rank,,0,,235,3,235,,0,,3
+3,9083,3,9083,gtr-selective-R1-rtt0-l0,"{""ok"":3}",32.954094,3,33.026631,0,nearest-rank,,0,,8039,3,8039,,0,,3
+3,5406,3,5406,gtr-tcp-R1-rtt0-l0,"{""ok"":3}",49.30472,3,50.44393,0,nearest-rank,48.677361,3,49.814457,4623,3,4623,2.974307,3,5.179906,3
+3,5562,3,5562,gtr-udp-R1-rtt0-l0,"{""ok"":3}",31.849801,3,33.838469,0,nearest-rank,,0,,4779,3,4779,,0,,3
+3,7178,3,7178,tls-dhe-rtt0-l0,"{""ok"":3}",2.404016,3,2.449088,0,nearest-rank,2.298206,3,2.36034,1297,3,1297,,0,,3
+3,15750,3,15750,tls-full-rtt0-l0,"{""ok"":3}",2.985473,3,3.189475,0,nearest-rank,2.864233,3,3.068877,15675,3,15675,,0,,3
+3,7179,3,7179,tls-ke-rtt0-l0,"{""ok"":3}",2.263951,3,2.347128,0,nearest-rank,2.172818,3,2.259061,201,3,201,,0,,3

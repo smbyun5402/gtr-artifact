@@ -1,0 +1,34 @@
+{
+  "external_publish_actions": false,
+  "manuscript_replay_files_byte_identical": 18,
+  "review_zip_sha256": "1015d317ce2c9209a4569e238ef50e698f2f43c29d59b970ffb3278537b3c2de",
+  "static_scan": {
+    "forbidden_extensions": 0,
+    "known_test_networks_files": [
+      "network/run.py",
+      "network/source/02_network_emulation/scripts/run_netns_experiment.py",
+      "november-wsl/02_network_emulation/scripts/run_blackout_experiment.py",
+      "november-wsl/02_network_emulation/scripts/run_full_reattest_experiment.py",
+      "november-wsl/02_network_emulation/scripts/run_netns_experiment.py",
+      "pi5/02_network_emulation/scripts/run_netns_experiment.py",
+      "reproduction/2026-12-02-wsl2/november/ack-blackout/manifest.json",
+      "reproduction/2026-12-02-wsl2/november/gtr-rtt/manifest.json"
+    ],
+    "private_path_secret_marker_matches": 0,
+    "unclassified_64_hex_patterns_by_path": {}
+  },
+  "tamarin_model_fingerprints": 2,
+  "tc275": {
+    "manifest_files": 583,
+    "prepublication_critical_files_verified": 3,
+    "vendor_files_withheld": 3
+  },
+  "verified_markdown_relative_links": 23,
+  "wsl2_release_projection": {
+    "december_records": 4319,
+    "november_records": 3600,
+    "projected_files": 12,
+    "records": 7919,
+    "removed_fingerprint_values": 9532
+  }
+}

@@ -1,0 +1,86 @@
+theory GTR
+/*
+  GT-R pre-confirmation core, symbolic model in Tamarin.
+  This three-message message-binding core abstracts the four-flight protocol:
+  each party proves it holds
+  its static KEM key by decapsulating a ciphertext encapsulated to it; the shared
+  session key is a hash of both KEM secrets and both identities; MAC tags (modeled
+  as keyed hashes) authenticate the transcript.  Ephemeral/DR-KEM layers are
+  abstracted. M4 adoption confirmation is outside this symbolic model.
+
+  Verified (unbounded sessions, Dolev-Yao attacker):
+    - executable      : the protocol can run to mutual acceptance (sanity)
+    - key_secrecy     : the session key is secret between honest peers
+    - auth_i_to_r     : if I accepts, R ran with the same key (agreement)
+    - auth_r_to_i     : if R accepts, I ran with the same key (agreement)
+    - inj_r_to_i      : that agreement is injective (no replay)
+*/
+begin
+
+builtins: asymmetric-encryption, hashing
+
+rule Register:
+    [ Fr(~ltk) ]
+  -->
+    [ !Ltk($A, ~ltk), !Pk($A, pk(~ltk)), Out(pk(~ltk)) ]
+
+// M1: initiator I encapsulates a fresh ki to responder R's static key.
+rule I1:
+    [ Fr(~ki), Fr(~ni), !Ltk($I, ltkI), !Pk($R, pkR) ]
+  -->
+    [ StI1($I, $R, ltkI, pkR, ~ki, ~ni)
+    , Out(<$I, ~ni, aenc(~ki, pkR)>) ]
+
+// M2: responder R decapsulates ki, encapsulates a fresh kj to I, sends its tag.
+rule R1:
+  let ki   = adec(ctI, ltkR)
+      sess = h(<ki, ~kj, pkI, pk(ltkR)>)
+      tagR = h(<'R', sess>)
+  in
+    [ In(<$I, ni, ctI>), Fr(~kj), Fr(~nj), !Ltk($R, ltkR), !Pk($I, pkI) ]
+  --[ RunningR($R, $I, sess) ]->
+    [ StR1($R, $I, sess)
+    , Out(<~nj, aenc(~kj, pkI), tagR>) ]
+
+// M3: initiator verifies R's tag, sends its own tag, accepts.
+rule I2:
+  let kj   = adec(ctJ, ltkI)
+      sess = h(<ki, kj, pk(ltkI), pkR>)
+  in
+    [ StI1($I, $R, ltkI, pkR, ki, ni), In(<nj, ctJ, tagR>) ]
+  --[ Eq(tagR, h(<'R', sess>))
+    , RunningI($I, $R, sess)
+    , CommitI($I, $R, sess)
+    , SecretKey($I, $R, sess) ]->
+    [ Out(h(<'I', sess>)) ]
+
+// responder verifies I's tag, accepts.
+rule R2:
+    [ StR1($R, $I, sess), In(tagI) ]
+  --[ Eq(tagI, h(<'I', sess>))
+    , CommitR($R, $I, sess)
+    , SecretKey($R, $I, sess) ]->
+    [ ]
+
+restriction Equality:
+    "All x y #i. Eq(x,y)@i ==> x = y"
+
+lemma executable:
+  exists-trace
+    "Ex I R s #i #j. CommitI(I,R,s)@i & CommitR(R,I,s)@j"
+
+lemma key_secrecy:
+    "All A B s #i. SecretKey(A,B,s)@i ==> not (Ex #k. K(s)@k)"
+
+lemma auth_i_to_r:
+    "All I R s #i. CommitI(I,R,s)@i ==> (Ex #j. RunningR(R,I,s)@j & j < #i)"
+
+lemma auth_r_to_i:
+    "All R I s #i. CommitR(R,I,s)@i ==> (Ex #j. RunningI(I,R,s)@j & j < #i)"
+
+lemma inj_r_to_i:
+    "All R I s #i. CommitR(R,I,s)@i ==>
+        ( (Ex #j. RunningI(I,R,s)@j & j < #i)
+        & not (Ex R2 I2 #i2. CommitR(R2,I2,s)@i2 & not(#i2 = #i)) )"
+
+end

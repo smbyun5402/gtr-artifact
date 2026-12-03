@@ -1,0 +1,23 @@
+GT-R protected-adoption state-machine verification
+================================================
+
+Tool: Tamarin Prover 1.12.0
+Backend: Maude 3.5.1
+Command: tamarin-prover --prove --auto-sources --quiet formal/gtr_adoption.spthy
+Model SHA-256: 65e0e4c47bf2e4c15572d4c3af6229ac211388d346e50b97523526f419013e84
+Result: 9/9 lemmas verified in 1.13 s
+
+  executable_mutual_adoption                         verified (9 steps)
+  initiator_commit_has_responder_commit              verified (38 steps)
+  responder_commits_once                             verified (10 steps)
+  expired_candidate_never_commits                    verified (44 steps)
+  candidate_expiry_requires_r2                       verified (2 steps)
+  rollback_keeps_committed_initiator_version         verified (60 steps)
+  rollback_keeps_committed_responder_version         verified (20 steps)
+  permanent_ack_loss_reaches_r2                      verified (9 steps)
+  replayed_ack_recovers_same_state                   verified (12 steps)
+
+Scope: This is an abstract multiset-rewrite model of the persistent adoption
+state machine. Authenticated CONF_I and ACK_R are represented by typed message
+facts; cryptographic secrecy and unforgeability remain covered by the separate
+GT-R core model and the computational assumptions in the manuscript.

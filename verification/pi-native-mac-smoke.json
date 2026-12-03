@@ -1,0 +1,19 @@
+{
+  "tool": "gtr_pi_bench",
+  "openssl": "OpenSSL 4.1.0 23 Oct 2026",
+  "mlkem": "ML-KEM-768",
+  "mldsa": "ML-DSA-65",
+  "iters": 10,
+  "warmup": 2,
+  "note": "times include EVP context creation and init per operation",
+  "results": {
+    "mlkem_keygen": {"n": 10, "median_us": 32.000, "p95_us": 37.000, "mean_us": 32.400, "min_us": 31.000, "max_us": 37.000},
+    "mlkem_encaps": {"n": 10, "median_us": 24.000, "p95_us": 28.000, "mean_us": 24.500, "min_us": 24.000, "max_us": 28.000},
+    "mlkem_decaps": {"n": 10, "median_us": 33.000, "p95_us": 33.000, "mean_us": 33.000, "min_us": 33.000, "max_us": 33.000},
+    "mldsa_sign": {"n": 10, "median_us": 528.000, "p95_us": 1989.000, "mean_us": 900.800, "min_us": 235.000, "max_us": 1989.000},
+    "mldsa_verify": {"n": 10, "median_us": 125.000, "p95_us": 129.000, "mean_us": 125.700, "min_us": 125.000, "max_us": 129.000},
+    "hkdf32": {"n": 10, "median_us": 2.500, "p95_us": 3.000, "mean_us": 2.500, "min_us": 2.000, "max_us": 3.000},
+    "hmac_sha256": {"n": 10, "median_us": 1.000, "p95_us": 1.000, "mean_us": 1.000, "min_us": 1.000, "max_us": 1.000},
+    "ff8": {"n": 10, "median_us": 17.000, "p95_us": 19.000, "mean_us": 17.000, "min_us": 15.000, "max_us": 19.000}
+  }
+}

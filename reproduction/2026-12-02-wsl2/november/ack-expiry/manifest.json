@@ -1,0 +1,16 @@
+{
+  "cryptography": "OpenSSL-backed ML-KEM-768 GT-R key schedule and HMAC adoption tags",
+  "generated_utc": "2026-12-02T15:59:28.784150+00:00",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "purpose": "drop every protected ACK_R through retry exhaustion; expire the initiator pending candidate and responder completion record; verify a delayed authentic ACK_R cannot promote and policy returns R2_REQUIRED",
+  "python": "3.12.3",
+  "retention_ms": 5000,
+  "retry_waits_ms": [
+    250,
+    500,
+    1000,
+    2000
+  ],
+  "schema": "gtr.ack-expiry.manifest.v1"
+}

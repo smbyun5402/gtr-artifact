@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/usnistgov/ACVP-Server",
+  "commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+  "purpose": "public known-answer tests; no target execution yet; raw vectors excluded from result exports",
+  "files": [
+    {
+      "path": "ML-KEM-keyGen-FIPS203\\prompt.json",
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ML-KEM-keyGen-FIPS203/prompt.json",
+      "bytes": 16066,
+      "sha256": "3F9CE34F6C836C77958BAD2729E837C3B213F44AC36C3065976E7ACCA6389523"
+    },
+    {
+      "path": "ML-KEM-keyGen-FIPS203\\expectedResults.json",
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ML-KEM-keyGen-FIPS203/expectedResults.json",
+      "bytes": 544032,
+      "sha256": "A253D0AD91C95EBEA5B409673DEFEF0AA49D65D4ED72286399E2E798DDF073A4"
+    },
+    {
+      "path": "ML-KEM-encapDecap-FIPS203\\prompt.json",
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ML-KEM-encapDecap-FIPS203/prompt.json",
+      "bytes": 624189,
+      "sha256": "998E22DFB12EFB14CE9FDFF911CA634B13612819A1806F25DA69ADBA7E16DB91"
+    },
+    {
+      "path": "ML-KEM-encapDecap-FIPS203\\expectedResults.json",
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ML-KEM-encapDecap-FIPS203/expectedResults.json",
+      "bytes": 190940,
+      "sha256": "9089EC6FF2424DA9F2782B89B2F831A329A3E28D6E5E24B802B78FF36AC61CDF"
+    }
+  ]
+}

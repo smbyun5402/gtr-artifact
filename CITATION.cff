@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite the manuscript and the repository commit used."
+type: software
+title: "GT-R: Verifier-Less Re-Authentication and State Reconciliation for DDIL Networks"
+authors:
+  - family-names: Byun
+    given-names: Seungmin
+  - family-names: Kim
+    given-names: Gwanwoo
+  - family-names: Park
+    given-names: Jiwon
+  - family-names: Lee
+    given-names: Hakjun
+repository-code: "https://github.com/smbyun5402/gtr-artifact"

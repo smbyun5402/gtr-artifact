@@ -1,0 +1,55 @@
+{
+  "baseline": "verifier-less mutually authenticated fresh PQ TLS 1.3",
+  "cryptography": "TLS 1.3 MLKEM768 with ML-DSA-65 client and server certificates",
+  "generated_utc": "2026-12-02T17:26:36.808823+00:00",
+  "network": "the same Linux namespace/router topology and zero-loss RTT sweep used for GT-R",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "schema": "gtr.pq-tls-peer.manifest.v1",
+  "timing_scope": "client process launch through receipt of the server's first protected HTTP response and orderly close; server readiness and credential provisioning excluded",
+  "conditions": [
+    {
+      "id": "pq-tls-rtt10-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 10.0
+    },
+    {
+      "id": "pq-tls-rtt50-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 50.0
+    },
+    {
+      "id": "pq-tls-rtt100-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 100.0
+    },
+    {
+      "id": "pq-tls-rtt200-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 200.0
+    },
+    {
+      "id": "pq-tls-rtt500-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 500.0
+    },
+    {
+      "id": "pq-tls-rtt1000-loss0",
+      "jitter_ms": 0.0,
+      "loss_percent": 0.0,
+      "repetitions": 100,
+      "rtt_ms": 1000.0
+    }
+  ]
+}

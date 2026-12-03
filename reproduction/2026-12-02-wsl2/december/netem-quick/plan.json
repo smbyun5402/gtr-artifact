@@ -1,0 +1,132 @@
+[
+  {
+    "cell": "tls-full-rtt100-l0",
+    "protocol": "tls",
+    "mode": "full",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "tls-dhe-rtt100-l0",
+    "protocol": "tls",
+    "mode": "dhe",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "tls-ke-rtt100-l0",
+    "protocol": "tls",
+    "mode": "ke",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-full-rtt100-l0",
+    "protocol": "dtls",
+    "mode": "full",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l0",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-ke-rtt100-l0",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l0-timer150",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-ke-rtt100-l0-timer150",
+    "protocol": "dtls",
+    "mode": "ke",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": true,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-tcp-R1-rtt100-l0",
+    "protocol": "gtr-tcp",
+    "mode": "R1",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-udp-R1-rtt100-l0",
+    "protocol": "gtr-udp",
+    "mode": "R1",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "gtr-selective-R1-rtt100-l0",
+    "protocol": "gtr-selective",
+    "mode": "R1",
+    "rtt_ms": 100,
+    "loss_pct": 0,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l20",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 100,
+    "loss_pct": 20,
+    "timer_150": false,
+    "stage": "main",
+    "index": 0
+  },
+  {
+    "cell": "dtls-dhe-rtt100-l20-timer150",
+    "protocol": "dtls",
+    "mode": "dhe",
+    "rtt_ms": 100,
+    "loss_pct": 20,
+    "timer_150": true,
+    "stage": "main",
+    "index": 0
+  }
+]

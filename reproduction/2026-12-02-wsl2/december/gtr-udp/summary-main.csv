@@ -1,0 +1,13 @@
+attempts,client_bytes_median,client_bytes_n,client_bytes_p95,condition,counts,elapsed_ms_median,elapsed_ms_n,elapsed_ms_p95,failures,p95_method,post_connect_ms_median,post_connect_ms_n,post_connect_ms_p95,server_bytes_median,server_bytes_n,server_bytes_p95,state_write_ms_median,state_write_ms_n,state_write_ms_p95,successes
+100,9083.0,100,9083,gtr-selective-R1-rtt100-l0,"{""ok"":100}",333.577081,100,334.936481,0,nearest-rank,,0,,8039.0,100,8039,,0,,100
+100,9782.0,100,13007,gtr-selective-R1-rtt100-l10,"{""ok"":100}",485.4982265,100,937.522411,0,nearest-rank,,0,,8390.5,100,11963,,0,,100
+100,12163.0,100,17002,gtr-selective-R1-rtt100-l20,"{""ok"":100}",935.0136735,100,1838.261973,0,nearest-rank,,0,,10922.5,100,15183,,0,,100
+100,14547.5,100,21053,gtr-selective-R1-rtt100-l30,"{""ok"":100}",1237.8184695,100,2737.71255,0,nearest-rank,,0,,12695.5,100,18869,,0,,100
+100,17470,89,25117,gtr-selective-R1-rtt100-l40,"{""ok"":89,""other"":11}",1988.254285,89,4241.553184,11,nearest-rank,,0,,15380,89,23694,,0,,89
+100,9083.0,100,10855,gtr-selective-R1-rtt100-l5,"{""ok"":100}",483.7019375,100,637.077234,0,nearest-rank,,0,,8039.0,100,10754,,0,,100
+100,5562.0,100,5562,gtr-udp-R1-rtt100-l0,"{""ok"":100}",333.7704125,100,335.677577,0,nearest-rank,,0,,4779.0,100,4779,,0,,100
+100,9428.0,98,20316,gtr-udp-R1-rtt100-l10,"{""ok"":98,""other"":2}",484.08108300000004,98,1825.931665,2,nearest-rank,,0,,4779.0,98,13867,,0,,98
+100,13432.0,72,25010,gtr-udp-R1-rtt100-l20,"{""other"":28,""ok"":72}",1301.946253,72,3034.484298,28,nearest-rank,,0,,7226.5,72,14103,,0,,72
+100,18028.0,40,31204,gtr-udp-R1-rtt100-l30,"{""ok"":40,""other"":60}",1978.8785785,40,4224.050377,60,nearest-rank,,0,,9323.0,40,14102,,0,,40
+100,19941.0,12,25996,gtr-udp-R1-rtt100-l40,"{""other"":88,""ok"":12}",2508.1366470000003,12,3484.31221,88,nearest-rank,,0,,4896.5,12,13867,,0,,12
+100,5680.0,100,13412,gtr-udp-R1-rtt100-l5,"{""ok"":100}",472.748657,100,1374.25023,0,nearest-rank,,0,,4779.0,100,9440,,0,,100

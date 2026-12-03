@@ -1,0 +1,4 @@
+path,reason,sha256
+Configurations/Debug/sync_on_halt.c,TASKING debug integration; redistribution not verified,415e26da034179bf906acf3fe567507afa19dcc42c0b39a884b8883bd6d7eede
+Configurations/Ifx_Cfg.h,Infineon; separate terms may govern despite Boost fallback,1bbcc9e9bb08ad671113a07238dbf43853d8b7d890c772df72774ef99348804b
+Lcf_Tasking_Tricore_Tc.lsl,Infineon; separate terms may govern despite Boost fallback,8c17660e71d9cf053938f359837fae32933b25966f894f8a60bc7a6e9ba8c5d4

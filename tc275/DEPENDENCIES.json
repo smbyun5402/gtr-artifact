@@ -1,0 +1,46 @@
+[
+  {
+    "name": "AURIX Development Studio",
+    "version": "1.10.40 Windows x64",
+    "included": false,
+    "required_for": "ADS import and regeneration of build recipes",
+    "source": "Infineon official AURIX Development Studio distribution; separately licensed"
+  },
+  {
+    "name": "TASKING VX-toolset for ADS non-commercial",
+    "version": "v1.1r8 Build 22011964",
+    "included": false,
+    "required_for": "cctc/astc linker, standard headers and runtime libraries",
+    "source": "Bundled separately licensed ADS toolchain; original version log included"
+  },
+  {
+    "name": "Infineon iLLD/Infra/Service SDK source Libraries/",
+    "version": "iLLD 1.0.1.12; project-initializer 1.1; TC27D",
+    "included": false,
+    "required_for": "Startup, SFRs, compiler abstraction, STM/ASCLIN and board support",
+    "source": "https://github.com/Infineon/AURIX_code_examples/tree/fa75e2f024d337cec8a23cb51e7e1eb90a43b2b3",
+    "exact_files": "SDK-REQUIRED-FILES.csv; original Windows Libraries tree is retained and matches the as-run manifest"
+  },
+  {
+    "name": "mlkem-native portable C",
+    "version": "4d69d6b0358e678e3a694ea1bb8404a41770f68e",
+    "included": true,
+    "source": "https://github.com/pq-code-package/mlkem-native/tree/4d69d6b0358e678e3a694ea1bb8404a41770f68e",
+    "location": "GTR_MLKEM768_TC275_SB/Crypto",
+    "license_notice": "notices/mlkem-native-LICENSE"
+  },
+  {
+    "name": "NIST ACVP public known-answer fixture",
+    "version": "975de31eb83d87039ec88934fdc47d8c312b892d; KeyGen26 Encaps26 Decaps86",
+    "included": true,
+    "location": "GTR_MLKEM768_TC275_SB/gtr_kat_vectors.h",
+    "source": "provenance/original-NIST_KAT_SOURCE.json",
+    "scope": "Public deterministic test inputs only; not production keys"
+  },
+  {
+    "name": "DAS/TAS debugger, USB drivers, OneEye and firmware images",
+    "included": false,
+    "required_for": "Not required for source inspection; debugger only for separately authorized future hardware work",
+    "source": "Infineon separately obtained installation; no binaries/images shipped"
+  }
+]

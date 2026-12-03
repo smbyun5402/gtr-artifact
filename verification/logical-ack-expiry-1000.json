@@ -1,0 +1,13 @@
+{
+  "expired_candidates_rejected": 1000,
+  "r2_required": 1000,
+  "retry_exhausted_ms": {
+    "median": 3750.0,
+    "p95": 3750.0
+  },
+  "schema": "gtr.ack-expiry.summary.v1",
+  "single_responder_commit": 1000,
+  "success_rate_percent": 100.0,
+  "successes": 1000,
+  "trials": 1000
+}

@@ -1,0 +1,27 @@
+{
+  "baseline_network": "100.0 ms RTT, zero loss, zero jitter",
+  "cryptography": "OpenSSL 4.0.2 ML-KEM-768 for ephemeral, static, and target-epoch FS-KEM; HKDF-SHA-256/HMAC-SHA-256 transcript authentication",
+  "generated_utc": "2026-12-02T15:58:56.894943+00:00",
+  "network_topology": "gtr_eval_i(10.10.0.2) -- gtr_eval_r -- gtr_eval_j(10.20.0.2)",
+  "openssl": "OpenSSL 4.0.2 25 Aug 2026 (Library: OpenSSL 4.0.2 25 Aug 2026)",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "retry_policy": "same attempt and byte-identical M1/M3/CONF_I; initial attempt plus at most three retries with 0.5, 1, 2, and 4 second socket timeouts",
+  "schema": "gtr.blackout.manifest.v1",
+  "conditions": [
+    {
+      "blackout_seconds": 0.75,
+      "id": "blackout-before_ack_r-0p75s",
+      "loss_percent": 100.0,
+      "repetitions": 100,
+      "rtt_ms": 100.0,
+      "trigger": "before_ack_r"
+    }
+  ],
+  "source_sha256": {
+    "gtr_blackout_endpoint.py": "7e770daea80e51353d00fc0dc12b7bb834a73f7000ca9fa28f46bc8a3d0983e6",
+    "gtr_net_endpoint.py": "214eb8ff25fbfd24956a37d170ee1a4f7f7a997d78dbcdb3383d9a0dbd7ddcd0",
+    "reauth_demo.py": "2dae95f42bd7e60e938ebd9db9c22454de86c0edcae156cea564404fccb8ab90",
+    "run_blackout_experiment.py": "c322e371e8b7bf572c14b1ef6d6d219871621bcec1e244af853b141e8ac655b6"
+  }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "condition": "blackout-before_ack_r-0p75s",
+    "attempts": 100,
+    "successes": 100,
+    "failures": 0,
+    "counts": {
+      "ok": 100
+    },
+    "p95_method": "interpolated",
+    "ttsc_ms_n": 0,
+    "ttsc_ms_median": null,
+    "ttsc_ms_p95": null,
+    "initiator_key_confirmation_ms_n": 0,
+    "initiator_key_confirmation_ms_median": null,
+    "initiator_key_confirmation_ms_p95": null,
+    "recovery_after_restore_ms_n": 100,
+    "recovery_after_restore_ms_median": 1067.598731,
+    "recovery_after_restore_ms_p95": 1070.7674964999999,
+    "handshake_total_ms_n": 100,
+    "handshake_total_ms_median": 2273.1947095,
+    "handshake_total_ms_p95": 2276.4191515,
+    "actual_blackout_ms_n": 100,
+    "actual_blackout_ms_median": 764.1427565,
+    "actual_blackout_ms_p95": 764.7049483000001,
+    "fresh_reconnect_ttsc_ms_n": 0,
+    "fresh_reconnect_ttsc_ms_median": null,
+    "fresh_reconnect_ttsc_ms_p95": null,
+    "retry_exhausted_ms_n": 0,
+    "retry_exhausted_ms_median": null,
+    "retry_exhausted_ms_p95": null
+  }
+]

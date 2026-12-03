@@ -1,0 +1,7 @@
+actual_blackout_ms_median,actual_blackout_ms_n,actual_blackout_ms_p95,attempts,condition,counts,failures,fresh_reconnect_ttsc_ms_median,fresh_reconnect_ttsc_ms_n,fresh_reconnect_ttsc_ms_p95,handshake_total_ms_median,handshake_total_ms_n,handshake_total_ms_p95,initiator_key_confirmation_ms_median,initiator_key_confirmation_ms_n,initiator_key_confirmation_ms_p95,p95_method,recovery_after_restore_ms_median,recovery_after_restore_ms_n,recovery_after_restore_ms_p95,retry_exhausted_ms_median,retry_exhausted_ms_n,retry_exhausted_ms_p95,successes,ttsc_ms_median,ttsc_ms_n,ttsc_ms_p95
+,0,,100,rtt10-loss0,"{""ok"":100}",0,,0,,,0,,102.702759,100,107.9176668,interpolated,,0,,,0,,100,112.9524615,100,118.11665074999999
+,0,,100,rtt100-loss0,"{""ok"":100}",0,,0,,,0,,378.2121385,100,442.63433754999994,interpolated,,0,,,0,,100,478.638332,100,542.9591316499999
+,0,,100,rtt1000-loss0,"{""ok"":100}",0,,0,,,0,,3080.8482910000002,100,3083.5229086,interpolated,,0,,,0,,100,4081.4455475000004,100,4084.10119565
+,0,,100,rtt200-loss0,"{""ok"":100}",0,,0,,,0,,678.8350224999999,100,684.29140515,interpolated,,0,,,0,,100,879.3674145,100,884.83266305
+,0,,100,rtt50-loss0,"{""ok"":100}",0,,0,,,0,,226.7242885,100,229.9192924,interpolated,,0,,,0,,100,277.0368835,100,280.2734146
+,0,,100,rtt500-loss0,"{""ok"":100}",0,,0,,,0,,1580.2306505000001,100,1582.6214604000002,interpolated,,0,,,0,,100,2080.78321,100,2083.161775
